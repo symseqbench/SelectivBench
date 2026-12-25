@@ -73,7 +73,9 @@ img/
 
 # Wandb
 wandb/
-wb_configs/
+wb_configs/*
+!wb_configs/context_ann_te*.yaml
+!wb_configs/context_snn_te*.yaml
 
 # Temporary files
 *.tmp
